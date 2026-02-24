@@ -6,5 +6,6 @@ In de toekomst willen we:
 * shop toevoegen
 * accounts toevoegen
 * leaderbord toevoegen
-* mooier gras
-* groter speelveld
+* gamemode creative toevoegen
+* mooier gras - klaar
+* groter speelveld - klaar
