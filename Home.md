@@ -1,3 +1,4 @@
+# HOME
 Welkom bij grasmaaier-upgraded!
 Deze game word gemaakt door Daan en Lauran.
 De link naar onze game: https://migawar.github.io/grasmaaier-UPgraded/
