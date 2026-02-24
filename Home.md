@@ -11,6 +11,7 @@ We willen:
 * mooier gras hebben - klaar
 * groter veld hebben - klaar
 * instellingen optimaliseren - in verwerking
+
 _niet uitgekomen_
 
 **UPDATE: Version 1.0**
@@ -20,4 +21,5 @@ We willen:
 * leaderbord toevoegen - in verwerking
 * gamemode "creative" toevoegen - in verwerking
 * live chat - in verwerking
+
 _niet uitgekomen_
