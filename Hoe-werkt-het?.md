@@ -27,3 +27,6 @@ Redeem hier een cheat.
 
 **Instellingen**
 Stel hier je opties in.
+
+**Shop**
+Koop hier diamanten en koop daarmee upgrades.
