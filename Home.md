@@ -12,6 +12,7 @@ We willen:
 * mooier gras hebben - klaar
 * groter veld hebben - klaar
 * instellingen optimaliseren - in verwerking
+* gamemode "creative" toevoegen - klaar, veranderd naar beta-doel
 
 _niet uitgekomen_
 
@@ -20,7 +21,7 @@ _niet uitgekomen_
 We willen:
 * accounts toevoegen - in verwerking
 * leaderbord toevoegen - in verwerking
-* gamemode "creative" toevoegen - in verwerking
-* live chat - in verwerking
+* gamemode "creative" toevoegen - klaar, veranderd naar beta-doel
+* live chat toevoegen - in verwerking
 
 _niet uitgekomen_
